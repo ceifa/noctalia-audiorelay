@@ -1,0 +1,23 @@
+{
+    "id": "audiorelay",
+    "name": "AudioRelay",
+    "version": "1.0.0",
+    "minNoctaliaVersion": "3.6.0",
+    "author": "ceifa",
+    "license": "MIT",
+    "description": "Monitor and control AudioRelay from the system bar",
+    "entryPoints": {
+        "main": "Main.qml",
+        "barWidget": "BarWidget.qml",
+        "controlCenterWidget": "ControlCenterWidget.qml",
+        "panel": "Panel.qml"
+    },
+    "dependencies": {
+        "plugins": []
+    },
+    "metadata": {
+        "defaultSettings": {
+            "pollIntervalSec": 5
+        }
+    }
+}
